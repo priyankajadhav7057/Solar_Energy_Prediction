@@ -1,0 +1,34 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>☀️ Solar Yield Prediction</title>
+  <link rel="stylesheet" href="../static/css/style.css" />
+
+
+</head>
+<body>
+  <div class="container">
+    <h2>☀️ Solar Yield Prediction</h2>
+    <form id="predictForm">
+      <input type="number" id="DC_POWER" placeholder="DC Power" required />
+      <input type="number" id="AC_POWER" placeholder="AC Power" required />
+      <input type="number" id="AMBIENT_TEMPERATURE" placeholder="Ambient Temperature (°C)" required />
+      <input type="number" id="MODULE_TEMPERATURE" placeholder="Module Temperature (°C)" required />
+      <input type="number" id="IRRADIATION" placeholder="Irradiation (W/m²)" required />
+      <input type="number" id="hour" placeholder="Hour (0–23)" required />
+      <input type="number" id="month" placeholder="Month (1–12)" required />
+      <input type="number" id="weekday" placeholder="Weekday (0–6)" required />
+      <button type="submit">Predict Yield</button>
+    </form>
+    <p id="result"></p>
+  </div>
+
+  <script src="../static/js/main.js"></script>
+</body>
+</html> 
